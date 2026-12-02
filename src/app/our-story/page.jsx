@@ -6,7 +6,7 @@ import {
 import { HugeiconsIcon } from "@hugeicons/react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { pageMetadata } from "../storefront-seo";
+import { pageMetadata } from "@/lib/storefront/seo";
 import { KitchenIllustration } from "./kitchen-illustration";
 import "./story.css";
 

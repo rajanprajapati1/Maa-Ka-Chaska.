@@ -1,4 +1,4 @@
-import { siteUrl } from "./storefront-seo";
+import { siteUrl } from "@/lib/storefront/seo";
 
 export default function robots() {
   return {

@@ -15,7 +15,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import { whatsappUrl } from "../storefront-data";
+import { whatsappUrl } from "@/lib/storefront/data";
 
 const topics = [
   "General enquiry",

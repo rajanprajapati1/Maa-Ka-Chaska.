@@ -37,8 +37,15 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Maa Ka Chaska storefront
 
+- `src/app` contains routes and files specific to each page. `src/app/(legacy)`
+  groups the old routes that redirect to current pages.
+- `src/components/storefront` contains shared storefront components.
+  `src/components/ui` contains the shadcn components.
+- `src/lib/storefront` contains menu data, cart logic, business settings, and
+  metadata helpers. `src/styles` contains site-wide CSS.
+
 The homepage, food menu and order page currently use a sample menu. Replace the
-dish names, descriptions and INR prices in `src/app/storefront-data.js`, add the
+dish names, descriptions and INR prices in `src/lib/storefront/data.js`, add the
 approved customer reviews there (each with `id`, `author` and `quote`), and
 replace the illustrative files in `public/storefront` with the approved photos.
 

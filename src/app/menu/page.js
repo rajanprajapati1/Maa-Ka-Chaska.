@@ -1,8 +1,7 @@
-import { previewNotice } from "../storefront-data";
-import { FoodCatalog } from "../storefront-interactions";
-
-import { pageMetadata } from "../storefront-seo";
-import { StorefrontIntro } from "../ui";
+import { FoodCatalog } from "@/components/storefront/food-catalog";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
+import { previewNotice } from "@/lib/storefront/data";
+import { pageMetadata } from "@/lib/storefront/seo";
 
 export const metadata = pageMetadata({
   path: "/menu",

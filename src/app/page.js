@@ -1,11 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FAQ } from "@/components/storefront/faq";
+import { FoodCatalog } from "@/components/storefront/food-catalog";
 import { Button } from "@/components/ui/button";
 import { Marquee } from "@/components/ui/marquee";
-import { faqs, previewNotice, reviews } from "./storefront-data";
-import { FoodCatalog } from "./storefront-interactions";
-import { pageMetadata } from "./storefront-seo";
-import { FAQ } from "./ui";
+import { faqs, previewNotice, reviews } from "@/lib/storefront/data";
+import { pageMetadata } from "@/lib/storefront/seo";
 
 export const metadata = pageMetadata({
   title: "Homestyle Indian Food",
@@ -78,9 +78,9 @@ export default function Home() {
         </div>
         <div>
           <p>
-            Maa Ka Chaska began with a familiar thought: sometimes all you want is
-            the food you grew up with. We’re starting with a cloud kitchen and
-            building towards a place where you can come by for those same
+            Maa Ka Chaska began with a familiar thought: sometimes all you want
+            is the food you grew up with. We’re starting with a cloud kitchen
+            and building towards a place where you can come by for those same
             homestyle flavours.
           </p>
           <div className="storefront-actions">

@@ -1,8 +1,7 @@
-import { business } from "../storefront-business";
-import { OrderReview } from "../storefront-interactions";
-
-import { pageMetadata } from "../storefront-seo";
-import { StorefrontIntro } from "../ui";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
+import { business } from "@/lib/storefront/business";
+import { pageMetadata } from "@/lib/storefront/seo";
+import { OrderReview } from "./order-review";
 
 export const metadata = pageMetadata({
   path: "/order",

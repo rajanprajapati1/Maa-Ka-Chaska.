@@ -1,4 +1,4 @@
-import { siteOrigin, siteUrl } from "./storefront-seo";
+import { siteOrigin, siteUrl } from "@/lib/storefront/seo";
 
 const pages = [
   "/",

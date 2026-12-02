@@ -1,10 +1,10 @@
 import { Message01Icon } from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
 import { Card } from "@/components/ui/card";
-import { business } from "../storefront-business";
-import { whatsappUrl } from "../storefront-data";
-import { pageMetadata } from "../storefront-seo";
-import { StorefrontIntro } from "../ui";
+import { business } from "@/lib/storefront/business";
+import { whatsappUrl } from "@/lib/storefront/data";
+import { pageMetadata } from "@/lib/storefront/seo";
 import { ContactForm } from "./contact-form";
 
 export const metadata = pageMetadata({

@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { FAQ } from "@/components/storefront/faq";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
 import { Button } from "@/components/ui/button";
-import { faqs } from "../storefront-data";
-import { pageMetadata } from "../storefront-seo";
-import { FAQ, StorefrontIntro } from "../ui";
+import { faqs } from "@/lib/storefront/data";
+import { pageMetadata } from "@/lib/storefront/seo";
 
 export const metadata = pageMetadata({
   title: "Frequently Asked Questions",

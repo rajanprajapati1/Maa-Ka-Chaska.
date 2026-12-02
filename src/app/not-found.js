@@ -1,6 +1,6 @@
 import Link from "next/link";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
 import { Button } from "@/components/ui/button";
-import { StorefrontIntro } from "./ui";
 
 export default function NotFound() {
   return (

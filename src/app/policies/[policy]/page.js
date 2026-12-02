@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
 import { Card } from "@/components/ui/card";
-import { pageMetadata } from "../../storefront-seo";
-import { StorefrontIntro } from "../../ui";
+import { pageMetadata } from "@/lib/storefront/seo";
 
 const policies = {
   privacy: {

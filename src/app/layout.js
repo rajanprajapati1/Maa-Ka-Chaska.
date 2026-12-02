@@ -1,11 +1,11 @@
 import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/600.css";
 import "@fontsource/poppins/700.css";
-import "./globals.css";
-import "./storefront.css";
-import { SiteHeader } from "./header";
-import { StorefrontFooter } from "./storefront-footer";
-import { FAQAssistant } from "./storefront-interactions";
+import "@/styles/globals.css";
+import "@/styles/storefront.css";
+import { FAQAssistant } from "@/components/storefront/faq-assistant";
+import { StorefrontFooter } from "@/components/storefront/site-footer";
+import { SiteHeader } from "@/components/storefront/site-header";
 
 export const metadata = {
   title: {

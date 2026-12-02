@@ -1,9 +1,9 @@
 import Link from "next/link";
+import { StorefrontIntro } from "@/components/storefront/page-intro";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { business } from "../storefront-business";
-import { pageMetadata } from "../storefront-seo";
-import { StorefrontIntro } from "../ui";
+import { business } from "@/lib/storefront/business";
+import { pageMetadata } from "@/lib/storefront/seo";
 
 export const metadata = pageMetadata({
   path: "/outlet",
