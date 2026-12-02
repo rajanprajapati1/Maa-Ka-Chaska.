@@ -18,7 +18,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN">
+    <html lang="en-IN" data-scroll-behavior="smooth">
       <body style={{ fontFamily: "Poppins, Arial, Helvetica, sans-serif" }}>
         <SiteHeader />
         {children}
